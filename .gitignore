@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+dist/
+android/
+ios/
+*.apk
+*.log
+*.zip
+/*.png
+!/icon.png
+.env
+.env.*
+*.jks
+*.keystore
+*.p8
+*.p12
+__pycache__/

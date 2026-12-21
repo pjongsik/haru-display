@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "하루 한 줄",
+    "slug": "haru-display",
+    "version": "1.0.2",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#091629",
+    "icon": "./icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.harudisplay.daily"
+    },
+    "android": {
+      "versionCode": 3,
+      "package": "com.harudisplay.daily",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "선택한 사진을 디스플레이 배경으로 사용합니다.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "현재 위치의 날씨를 표시하기 위해 위치를 사용합니다."
+        }
+      ]
+    ]
+  }
+}
